@@ -31,6 +31,17 @@ once they have a good job.
 Living together before marriage is not part of the culture. So the vetting process, family ties,
 guardrails and a shared cultural understanding become the core of what keeps a couple together.
 
+## What the owner wants it to be
+
+Said on 2026-12-28, after the description above.
+
+- A website, and a serious one.
+- Easy to search and filter for a particular kind of person, as in traditional matchmaking, not
+  swiping.
+- High-quality information, validated by our own staff.
+- The people who use it buy the reach-outs they send to profiles.
+- Payment goes through a foreign credit card, and the company will be registered in Toronto.
+
 ## What this means for the product
 
 | Belief | So Shombondho... |
@@ -40,6 +51,8 @@ guardrails and a shared cultural understanding become the core of what keeps a c
 | People blend East and West | leaves the decisions with the member, while family advises |
 | "A little practising" and "not that traditional" are not boxes | uses scales and the member's own words, not either/or labels |
 | No living together first | makes vetting, and frank talk about married life, part of the path |
+| Families vet before they trust | has staff verify every profile before anyone can find it |
+| Choosing a spouse is serious | lets people search, compare and shortlist, with no swiping |
 | People will move for a good match | treats country, residency and willingness to move as first-class facts |
 | Pressure starts at a milestone | lets members set their own pace, and lets family see progress without having to ask |
 
@@ -65,3 +78,5 @@ guardrails and a shared cultural understanding become the core of what keeps a c
 3. What should family be able to see? Would members accept family reading a conversation?
 4. Do families expect to decide, or to advise?
 5. How do people search today, and what goes wrong?
+6. Will people hand over documents and a video to be verified?
+7. Will they pay for each reach-out, and what price feels fair?
