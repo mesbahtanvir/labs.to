@@ -1,0 +1,8 @@
+# Source of truth for this idea. CI, releases and tooling all read this file.
+name: shombondho
+title: "Shombondho"
+stage: spark          # spark | prototype | alpha | live | archived
+platforms: []
+backend: supabase      # supabase | none
+owner: "Mesbah Tanvir"
+bundle_id: to.labs.shombondho   # iOS bundle id and Android applicationId
